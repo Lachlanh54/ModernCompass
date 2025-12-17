@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Neuro-Sexual Compass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>The Neuro-Sexual Political Compass</h1>
+        <p class="subtitle">A Modernized Zeitgeist Visualizer</p>
+    </header>
+
+    <main>
+        <section id="visualizer-section">
+            <div class="canvas-container">
+                <canvas id="compassCanvas" width="800" height="800"></canvas>
+            </div>
+            <div id="user-result-display" class="hidden">
+                <h2>You are: <span id="result-archetype">...</span></h2>
+                <p>Coordinates: <span id="result-coords"></span></p>
+                <button onclick="location.reload()" class="opt-btn" style="margin-top:10px;">Reset</button>
+            </div>
+            <button id="start-quiz-btn" onclick="scrollToQuiz()">Take the Test</button>
+        </section>
+
+        <section id="theory-section">
+            <h2>The Theory</h2>
+            
+            <div class="axis-explanation">
+                <h3>The Horizontal Axis: Expression</h3>
+                <div class="split">
+                    <div class="left">
+                        <h4>Gay (Left)</h4>
+                        <p>Overt, expressive, "camp," embracing the aesthetic of the "other." Rejection of traditional norms.</p>
+                    </div>
+                    <div class="right">
+                        <h4>Closeted (Right)</h4>
+                        <p>Repressed, "trad," hyper-masculine signaling, denial. Sublimation of self into rigid structures.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="axis-explanation">
+                <h3>The Vertical Axis: Neurology</h3>
+                <div class="split">
+                    <div class="top">
+                        <h4>Stimming (Up)</h4>
+                        <p>Unfiltered neurodivergence, chaos, "brain rot," lack of inhibition. Raw dopamine seeking.</p>
+                    </div>
+                    <div class="bottom">
+                        <h4>Masking (Down)</h4>
+                        <p>High-functioning presentation, rigid social adherence, calculated sanity, corporate safety.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quadrants-grid">
+                <div class="card red">
+                    <h3>🟥 Feral Pop-Star</h3>
+                    <p><strong>Gay + Stimming.</strong> Pure chaotic energy. No filter. Weaponized vulnerability. <em>"I'm literally just a girl."</em></p>
+                </div>
+                <div class="card blue">
+                    <h3>🟦 Edgelord Gym-Bro</h3>
+                    <p><strong>Closeted + Stimming.</strong> Repressed energy channeled into obsession. Crypto, macros, and rage. <em>"It's over for you."</em></p>
+                </div>
+                <div class="card green">
+                    <h3>🟩 Corporate Slay</h3>
+                    <p><strong>Gay + Masking.</strong> Weaponized politeness. HR-approved radicalism. High-functioning anxiety. <em>"Let's circle back."</em></p>
+                </div>
+                <div class="card yellow">
+                    <h3>🟨 Hustle-Grindset</h3>
+                    <p><strong>Closeted + Masking.</strong> The NPC. Obsessed with status and optimization. Spiritually hollow. <em>"Optimize the workflow."</em></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz-section">
+            <h2>The Assessment</h2>
+            <div id="quiz-container">
+                <div id="question-box">
+                    <h3 id="q-text">Question text goes here</h3>
+                    <div class="options">
+                        <button class="opt-btn" onclick="answer(1)">Strongly Agree</button>
+                        <button class="opt-btn" onclick="answer(0.5)">Agree</button>
+                        <button class="opt-btn" onclick="answer(0)">Neutral</button>
+                        <button class="opt-btn" onclick="answer(-0.5)">Disagree</button>
+                        <button class="opt-btn" onclick="answer(-1)">Strongly Disagree</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Satire Project. Not medical or political advice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
